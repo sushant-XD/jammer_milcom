@@ -116,4 +116,4 @@ int main(int argc, char *argv[]) {
 // write sin wave complex float to file .fc32
 // use pysdr in python to read the constellation
 // write sin wave as csv file as well, I will handle cartesian plotting
-// Make soem argmetns for write to iq and write to csv
+//

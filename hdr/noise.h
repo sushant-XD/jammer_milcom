@@ -16,7 +16,6 @@
 const float PI = std::acos(-1.0);
 
 std::vector<std::complex<float>> generateComplexSineWave(const all_args_t args);
-
 void transmission(uhd::usrp::multi_usrp::sptr usrp, const all_args_t args);
 
 #endif

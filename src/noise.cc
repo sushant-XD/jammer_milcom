@@ -8,7 +8,7 @@ generateComplexSineWave(const all_args_t args) {
 
   const float delta_t =
       1.0f / args.sampling_freq; // Calculates the time between each sample;
-                                // Sample interval
+                                 // Sample interval
   float halfBandwidth = args.bandwidth / (2.0f);
   float phase = args.initial_phase;
 
@@ -72,7 +72,7 @@ void transmission(uhd::usrp::multi_usrp::sptr usrp, const all_args_t args) {
   metadata.has_time_spec = false;
 
   std::vector<std::complex<float>> samples = generateComplexSineWave(args);
-  
+
   while (true) {
 
     // Transmit samples
